@@ -19,12 +19,11 @@ class Stylianos:
 
 ## 🎓 Education
 
-Motivated Applied Informatics penultimate-year student at the University of Macedonia, with a passion for software development.
+Motivated Applied Informatics last-year student at the University of Macedonia.
 
 ---
 
 
-## 🛠️ Tech Stack
 
 ### 💻 Languages
 
@@ -37,9 +36,7 @@ Motivated Applied Informatics penultimate-year student at the University of Mace
 ## 📫 Connect with Me
 
 <p align="center">
-  <a href="https://www.instagram.com/stelioshon/">
-    <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"/>
-  </a>
+ 
   <a href="https://www.linkedin.com/in/stylianoss/">
     <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
   </a>
@@ -54,6 +51,3 @@ Motivated Applied Informatics penultimate-year student at the University of Mace
   <img src="https://komarev.com/ghpvc/?username=StylianosChondrodimos&style=for-the-badge&color=2E9EF7" alt="Profile Views"/>
 </p>
 
-<p align="center">
-  <i>"The best way to predict the future is to build it." — Alan Kay</i>
-</p>
