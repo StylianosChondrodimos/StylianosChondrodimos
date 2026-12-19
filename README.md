@@ -3,7 +3,7 @@
 
 ---
 
-## 🧑‍💻 About Me
+## About Me
 
 ```python
 class Stylianos:
@@ -17,15 +17,15 @@ class Stylianos:
 ```
 ---
 
-## 🎓 Education
+## Education
 
-Motivated Applied Informatics last-year student at the University of Macedonia.
+Applied Informatics student at University Of Macedonia, Computer Science and Technology .
 
 ---
 
 
 
-### 💻 Languages
+### Tech Stack
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white)
@@ -33,7 +33,7 @@ Motivated Applied Informatics last-year student at the University of Macedonia.
 
 ---
 
-## 📫 Connect with Me
+## Connect with Me
 
 <p align="center">
  
